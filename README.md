@@ -60,6 +60,7 @@ I turn messy real-world data into deployed, benchmarked tools, and I publish the
 
 | Project | What it shows | Stack |
 |---|---|---|
+| [E-commerce Delivery and Customer Analytics](https://github.com/DakshrajKurki/SQL-ecommerce-analytics) | ~100K Olist orders modelled in SQL: late orders are 6.7% of orders but ~28% of 1–2 star reviews; 3% repeat rate | SQL · DuckDB · Python |
 | [Sales Prediction from Ad Spend](https://github.com/DakshrajKurki/Sales-Prediction-using-Advertising-Dataset---project) | Regression models comparing TV/Radio/Newspaper impact, Gradient Boosting R² **0.98** | Python · scikit-learn |
 | [Business Analytics with Power BI](https://github.com/DakshrajKurki/Assignment-Business-analytics) | Multi-source data modelling, Power Query cleaning, interactive dashboards | Power BI · DAX · MySQL |
 | [Carbon Credit Marketplace, Green Ledgers](https://github.com/DakshrajKurki/Carbon-Marketplace-Simulation-Website-1M1B-) | Analysis of 5,000 carbon trades, Tableau dashboard and simulator website (1M1B internship) | Tableau · JS |
